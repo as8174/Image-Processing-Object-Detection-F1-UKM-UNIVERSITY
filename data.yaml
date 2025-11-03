@@ -1,0 +1,6 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['Alpine', 'Aston Martin', 'Ferrari', 'Hass', 'Mclaren', 'Mercedes', 'Racing Bulls', 'Redbull', 'Sauber', 'Williams']
